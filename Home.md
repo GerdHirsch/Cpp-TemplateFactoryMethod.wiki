@@ -1,3 +1,10 @@
 Welcome to the Cpp-TemplateFactoryMethod wiki!
+This project is to experiment with the C++ template based implementation of the GoF Template Method Pattern.
+There are Template Methods, Hook Methods, pure abstract Hook Methods, overloaded HookMethods and Hook Template Methods.
+Try to redefine different methods, multiple base classes, and so on... and learn from the output.
+
+The accept method in 
+[Visitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki)
+is based on the technique described here in this repository.
 
 
