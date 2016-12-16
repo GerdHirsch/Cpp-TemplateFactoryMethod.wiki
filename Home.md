@@ -1,4 +1,4 @@
-Welcome to the Cpp-TemplateFactoryMethod wiki!
+#Welcome to the Cpp-TemplateFactoryMethod wiki!
 This project is to experiment with the C++ template based implementation of the GoF Template Method Pattern.
 There are Template Methods, Hook Methods, pure abstract Hook Methods, overloaded HookMethods and Hook Template Methods.
 Try to redefine different methods, multiple base classes, and so on... and learn from the output.
