@@ -5,7 +5,7 @@ Try to redefine different methods, Application specific types and use it in the 
 
 The accept method in 
 [Visitor](https://github.com/GerdHirsch/Cpp-VisitorFrameworkCyclicAcyclic/wiki)
-and [Layers](https://github.com/GerdHirsch/Layers)
+and project [Layers](https://github.com/GerdHirsch/Layers)
 are based on the technique described here in this repository.
 
 
