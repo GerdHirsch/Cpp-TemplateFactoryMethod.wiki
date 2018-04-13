@@ -22,7 +22,7 @@ are based on the technique described here in this repository.
 
 # Definitions
 ## Hook Methods
-Hook Methods are variation points, the hot spots of the design. They can be overridden to redefine behavior of a specialization. They are typically are protected or private! Because they must not be used outside of the context they are intended to.
+Hook Methods are variation points, the hot spots of the design. They can be overridden to redefine behavior of a specialization. They are typically protected or private! Because they must not be used outside of the context they are intended to.
 
 Some of them have default implementations, some are abstract and must be overridden.
 ## Template Methods 
