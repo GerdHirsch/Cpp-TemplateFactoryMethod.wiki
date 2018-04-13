@@ -3,27 +3,29 @@ This project is intended to be used as an area to experiment with the C++ templa
 
 There are Template Methods, Hook Methods, pure abstract Hook Methods, i.e. Factory Methods, overloaded HookMethods and Hook Template Methods and even static HookMethods. There is also a non polymorphic NonHookMethod().
 
-They are called in the base-class 
+They are called in the **base-class**
 [Implementation ](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/blob/master/TemplateFactoryMethod/src/Implementation.h)
 in `TemplateMethod()` and in the derived-class 
 [`Application`](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/blob/master/TemplateFactoryMethod/src/Application.h) 
-in `TemplateHookMethod()`. It demonstrates the polymorphic use of non virtual operations in diffrent contexts:
+in `TemplateHookMethod()`. It demonstrates the polymorphic use of non virtual operations in different contexts:
 1. context of base-class
 2. context of derived-class
+## base-class demonstrates
+* how to access the context of the derived-class (`This()->`) to call polymorphic methods by name shadowing, which is the static polymorphic way to call methods.
 
-## derived-class demonstrates 
-* how to give access to protected and private members to the base-class (`friend class Implementation<Application>`)
-* how to give access to shadowed names of base-class (using base_type::name)
-
-1. base-class
+The `TemplateMethod()`demonstrates:
 call of ( all static / non static)
-* a non polymorphic method
-* a polymorphic method
+* a non polymorphic method via `this->`
+* a polymorphic method via `This()->`
 * a non polymorphic overridden method, don´t do this at home!
 * a overridden polymorphic method
 * a non overridden polymorphic method
 * a pure abstract overridden polymorphic method
 * a polymorphic template method (TemplateHookMethod)
+
+## derived-class demonstrates 
+* how to give access to protected and private members to the base-class (`friend class Implementation<Application>`)
+* how to give access to shadowed names of base-class (using base_type::name)
 
 2. derived-class
 TemplateHookMethod demonstrates
