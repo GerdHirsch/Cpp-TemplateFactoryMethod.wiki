@@ -4,7 +4,7 @@ this is a strage name, but it means inherit from a template and the argument is 
 `class Application : public Implementation<Application>{..};`
 
 # Name shadowing vs. virtual
-The derived type `Application `is known at compile-time in the base-class `Implementation `via template parameter `ConcreteApplication`. Hence `this `can be static casted: `static_cast<ConcreteApplication*>(this)` done in Method `This()`. To make clear what it is, the alias `using this_type = ConcreteApplication;` is defined.
+The derived type `Application `is known at compile-time in the base-class `Implementation `via template parameter `ConcreteApplication`. Hence `this `can be static casted: `static_cast<ConcreteApplication*>(this)` done in Method `This()`. To make clear what it is, the alias `using this_type = ConcreteApplication;` is defined and used in the cast instead of the name of the parameter.
 
 To access a member of a template use `this->`, but `this `is the scope of the class where it´s used, in this case `Implementation<Application>`. 
 
