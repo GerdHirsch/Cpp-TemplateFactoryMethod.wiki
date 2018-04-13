@@ -11,7 +11,10 @@ To access a member of a template use `this->`, but `this `is the scope of the cl
 To access a member of the derived class `Application`, use `This()->` which casts `this ` to `this_type` as described above.
 Because `This()` is of type `Application*const`, the name resolution starts in that scope with the consequence, all names from the base-class are hidden, if the name is used in any way in the derived-class. 
 
-But with `using base_type::name`, it is possible to expand the scope, where the name is searched for, with `using base_type = Implementation<Application>;` With this in place, the name of a overloaded method wich one of them is overridden in the derived-class, the overloads from base-class will be found.
+With `using base_type = Implementation<Application>;` 
+we can have a using declaration `using base_type::name`, which expands the scope, where the name is searched for.
+
+With this in place in the derive-class, the name of e.g. a overloaded method witch one of them is overridden in the derived-class, the overloads from base-class will be found. `This()->overloadedAndOverriddenMethod(42)`
 
 
 [Template Method Pattern with CRTP](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/blob/master/TemplateFactoryMethod/TemplateFactoryMethodStaticPolimorphImplementationC%2B%2B.png)
