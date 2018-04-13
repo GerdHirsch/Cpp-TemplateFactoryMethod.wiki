@@ -1,8 +1,8 @@
 ## Hook Methods
 Hook Methods are variation points, the hot spots of the design. They can be overridden to redefine behavior of a specialization. They are typically protected or private! Because they must not be used outside of the context they are intended to. They have a default implementation.
 
-## abstract Hook Methods
-Are the same as Hook Methods but without a default implementations.
+## Abstract Hook Methods
+Are the same as Hook Methods but without a default implementation.
 
 ## Non Hook Methods
 are not inteded to be specialized. They are defined in the base-class e.g. just to give a task a name.
