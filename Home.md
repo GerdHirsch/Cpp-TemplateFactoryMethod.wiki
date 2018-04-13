@@ -8,6 +8,13 @@ They are called in the base-class
 in `TemplateMethod()` and in the derived-class 
 [`Application`](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/blob/master/TemplateFactoryMethod/src/Application.h) 
 in `TemplateHookMethod()`. It demonstrates the polymorphic use of non virtual operations in diffrent contexts:
+1. context of base-class
+2. context of derived-class
+
+## derived-class demonstrates 
+* how to give access to protected and private members to the base-class (`friend class Implementation<Application>`)
+* how to give access to shadowed names of base-class (using base_type::name)
+
 1. base-class
 call of ( all static / non static)
 * a non polymorphic method
@@ -21,7 +28,7 @@ call of ( all static / non static)
 2. derived-class
 TemplateHookMethod demonstrates
 call of (all static / non static)
-* method not declared in base-type
+* a pure abstract method (cause it´s not declared in base-type)
 * method only defined in base-type
 * method defined in base-type and this-type (overridden)
 * call of base-type::method of overridden method 
