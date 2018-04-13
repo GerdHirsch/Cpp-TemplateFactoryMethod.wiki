@@ -1,6 +1,16 @@
 # C++ template based GoF Template Method Pattern
 This project is intended to be used as an area to experiment with the C++ template based (CRTP) implementation of the GoF Template Method Pattern.
 
+There are Template Methods, Hook Methods, pure abstract Hook Methods, i.e. Factory Methods, overloaded HookMethods and Hook Template Methods and even static HookMethods. There is also a non polymorphic NonHookMethod().
+
+They are called in the **base-class**
+[Implementation ](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/blob/master/TemplateFactoryMethod/src/Implementation.h)
+in `TemplateMethod()` and in the **derived-class** 
+[`Application`](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/blob/master/TemplateFactoryMethod/src/Application.h) 
+in `TemplateHookMethod()`. It demonstrates the polymorphic use of non virtual operations in different contexts:
+1. context of base-class
+2. context of derived-class
+
 
 Try to redefine different methods, Application specific types and use it in the base type, multiple base classes, and so on... and learn from the output.
 
@@ -16,7 +26,8 @@ Hook Methods are variation points, the hot spots of the design. They can be over
 
 Some of them have default implementations, some are abstract and must be overridden.
 ## Template Methods 
-Template Methods define a step by step procedure or algorithm in terms of Hook Methods.They typically cannot be overridden. They define in this way the invariant of the of the steps.
+Template Methods define a step by step procedure or algorithm in terms of Hook Methods.They typically cannot be overridden. They define in this way the invariant of the order of the of the steps.
 ## Template Hook Methods
 define a step by step procedure like Template Methods, but can be overridden to insert a special step or to remove one.
+Just to replace one, overridde the Hook-Method.
 
