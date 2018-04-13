@@ -1,5 +1,6 @@
 # C++ template based GoF Template Method Pattern
 This project is intended to be used as an area to experiment with the C++ template based (CRTP) implementation of the GoF Template Method Pattern.
+
 There are Template Methods, Hook Methods, pure abstract Hook Methods, i.e. Factory Methods, overloaded HookMethods and Hook Template Methods and even static HookMethods.
 Try to redefine different methods, Application specific types and use it in the base type, multiple base classes, and so on... and learn from the output.
 
