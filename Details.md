@@ -36,3 +36,6 @@ call of (all static / non static)
 * method only defined in base-class
 * method defined in base-class and derived-class (overridden)
 * call of base_type::method of overridden method 
+
+# Further experiments
+Define a member-type in base-class and redefine it in derived-class. Use method of member-type via `This()->membertype::operation()`
