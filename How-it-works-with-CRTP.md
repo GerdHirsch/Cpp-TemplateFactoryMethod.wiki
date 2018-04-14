@@ -14,9 +14,9 @@ Because `This()` is of type `Application*const`, the name resolution starts in t
 With `using base_type = Implementation<Application>;` 
 we can have a using declaration `using base_type::name`, which expands the scope, where the name is searched for.
 
-With this in place in the derive-class, the name of e.g. a overloaded method witch one of them is overridden in the derived-class, the overloads from base-class will be found.
+With this in place in the derived-class, the name of e.g. a overloaded method witch one of them is overridden in the derived-class, the overloads from base-class will be found.
 
-`This()->overloadedAndOverriddenMethod(42)` in this Version named  `HookMethod2(int)` with an overload `HookMethod2()` which is overridden in Application.
+`This()->overloadedAndOverriddenMethod(42)` in this Version named  `HookMethod2(int)` with an overload `HookMethod2()` which is overridden in `Application `and called in base-class `Implementation`.
 
 
 [Template Method Pattern with CRTP](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/blob/master/TemplateFactoryMethod/TemplateFactoryMethodStaticPolimorphImplementationC%2B%2B.png)
