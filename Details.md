@@ -1,4 +1,4 @@
-# Details
+# What it demonstrates
 There are Template Methods, Hook Methods, pure abstract Hook Methods, i.e. Factory Methods, overloaded HookMethods and Hook Template Methods and even static HookMethods. There is also a non polymorphic NonHookMethod().
 
 They are called in the **base-class**
