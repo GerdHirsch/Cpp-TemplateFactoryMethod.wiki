@@ -1,5 +1,5 @@
 # CRTP Corriously Recuring Template Pattern
-this is a strage name, but it means inherit from a template and the argument is you!
+this is a strage name, but it means inherit from a template and the argument is the class itself!
 
 `class Application : public Implementation<Application>{..};`
 
