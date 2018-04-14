@@ -9,7 +9,7 @@ The derived type `Application `is known at compile-time in the base-class `Imple
 To access a member of a template use `this->`, but `this `is the scope of the class where it´s used, in this case `Implementation<Application>`. 
 
 To access a member of the derived class `Application`, use `This()->` which casts `this ` to `this_type` as described above.
-Because `This()` is of type `Application*const`, the name resolution starts in that scope with the consequence, all names from the base-class are hidden, if the name is used in any way in the derived-class. 
+Because `This()` is of type `Application*const`, the name resolution starts in that scope with the consequence, all names from the outer scope e.g. the base-class are hidden, if the name is used in any way in the derived-class. 
 
 With `using base_type = Implementation<Application>;` 
 we can have a using declaration `using base_type::name`, which expands the scope, where the name is searched for.
