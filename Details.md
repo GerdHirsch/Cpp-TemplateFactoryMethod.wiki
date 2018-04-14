@@ -15,7 +15,7 @@ The `TemplateMethod()`demonstrates:
 call of ( all static / non static)
 * a non polymorphic method via `this->`
 * a polymorphic method via `This()->`
-* a non polymorphic overridden method, don´t do this at home!
+* a non polymorphic redefined method, don´t do this at home!
 * a redefined polymorphic method
 * a non redefined polymorphic method (indeed, calls base_type::method)
 * a pure abstract defined polymorphic method
