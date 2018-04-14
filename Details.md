@@ -33,6 +33,6 @@ Because the effect is, you send the same message to the same object resulting in
 TemplateHookMethod demonstrates
 call of (all static / non static)
 * a pure abstract method (cause it´s not declared in base-type)
-* method only defined in base-type
-* method defined in base-type and this-type (overridden)
-* call of base-type::method of overridden method 
+* method only defined in base-class
+* method defined in base-class and derived-class (overridden)
+* call of base_type::method of overridden method 
