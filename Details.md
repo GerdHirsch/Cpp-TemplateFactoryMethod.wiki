@@ -14,9 +14,10 @@ in `TemplateHookMethod()`. It demonstrates the polymorphic use of non virtual op
 The `TemplateMethod()`demonstrates:
 call of ( all static / non static)
 * a non polymorphic method via `this->`
-* a polymorphic method via `This()->`
 * a non polymorphic redefined method, don´t do this at home!
-* a redefined polymorphic method
+* some polymorphic method via `This()->`
+* a redefined polymorphic method 
+* a redefined overloaded polymorphic method 
 * a non redefined polymorphic method (indeed, calls base_type::method)
 * a pure abstract defined polymorphic method
 * a polymorphic template method (TemplateHookMethod)
