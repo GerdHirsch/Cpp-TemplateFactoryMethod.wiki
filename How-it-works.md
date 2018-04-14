@@ -16,7 +16,7 @@ we can have a using declaration `using base_type::name`, which expands the scope
 
 With this in place in the derive-class, the name of e.g. a overloaded method witch one of them is overridden in the derived-class, the overloads from base-class will be found.
 
-`This()->overloadedAndOverriddenMethod(42)`
+`This()->overloadedAndOverriddenMethod(42)` in this Version named `Method2()` with an overload `Method2(int)`.
 
 
 [Template Method Pattern with CRTP](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/blob/master/TemplateFactoryMethod/TemplateFactoryMethodStaticPolimorphImplementationC%2B%2B.png)
