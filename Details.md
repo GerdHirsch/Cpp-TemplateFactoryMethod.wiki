@@ -27,7 +27,7 @@ Because the effect is, you send the same message to the same object resulting in
 
 ## derived-class demonstrates 
 * how to give access to protected and private members to the base-class (`friend class Implementation<Application>`)
-* how to give access to shadowed names of base-class (using base_type::name)
+* how to give access to shadowed names of base-class (`using base_type::name`)
 
 **derived-class**
 TemplateHookMethod demonstrates
