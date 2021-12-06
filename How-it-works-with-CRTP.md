@@ -1,5 +1,5 @@
 # CRTP Corriously Recuring Template Pattern
-this is a strage name, but it means inherit from a template and the argument is the class itself!    
+this is a strange name, but it means inherit from a template and the argument is the class itself!    
 [`class Application : public Implementation<Application>{..};`](https://github.com/GerdHirsch/Cpp-TemplateFactoryMethod/blob/master/TemplateFactoryMethod/src/Application.h)
 
 # Name shadowing vs. virtual
